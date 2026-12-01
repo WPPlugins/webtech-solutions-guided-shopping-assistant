@@ -1,0 +1,35 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "aisle/assistant",
+	"title": "Shopping assistant",
+	"category": "woocommerce",
+	"icon": "format-chat",
+	"description": "Place the guided shopping assistant directly in a page, post or template instead of the floating bubble.",
+	"keywords": [
+		"assistant",
+		"shopping",
+		"guided",
+		"chat"
+	],
+	"textdomain": "webtech-solutions-guided-shopping-assistant",
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"align": [
+			"wide",
+			"full"
+		],
+		"spacing": {
+			"margin": true
+		}
+	},
+	"attributes": {
+		"height": {
+			"type": "number",
+			"default": 560
+		}
+	},
+	"editorScript": "file:../../assets/block-editor.js",
+	"editorStyle": "file:../../assets/block-editor.css"
+}

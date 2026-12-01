@@ -1,0 +1,94 @@
+/**
+ * Aisle — the block preview, in the editor (S-24).
+ *
+ * Its own class names, not the assistant's. Reusing `.aisle-panel` here
+ * would drag the front-end layout into the editor canvas — including
+ * the fixed positioning that would drop a floating panel over the post
+ * — and would couple the editor preview to layout changes it has no
+ * reason to follow.
+ *
+ * Colour is the opposite case, and is shared on purpose: these read the
+ * same `--aisle-*` properties the assistant does, printed into the
+ * editor by `aisle_block_editor_assets()`. A merchant changing their
+ * palette sees it here, and there is no second set of colours to keep
+ * in step with the first.
+ */
+
+.aisle-block-preview {
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+	border-radius: 18px;
+	background-color: var(--aisle-surface, #FFFFFF);
+	box-shadow: 0 8px 28px var(--aisle-shadow, rgba(17, 23, 31, 0.28));
+}
+
+.aisle-block-preview__panel {
+	display: flex;
+	flex: 1 1 auto;
+	flex-direction: column;
+	min-height: 0;
+}
+
+.aisle-block-preview__head {
+	flex: 0 0 auto;
+	padding: 15px 20px;
+	background-color: var(--aisle-panel, #1E2A38);
+	color: var(--aisle-on-panel, #FFFFFF);
+	font-size: 15px;
+	font-weight: 700;
+	letter-spacing: 0.2px;
+}
+
+.aisle-block-preview__body {
+	flex: 1 1 auto;
+	padding: 18px 16px;
+	background-color: var(--aisle-canvas, #F6F6F7);
+}
+
+.aisle-block-preview__bot {
+	display: inline-block;
+	max-width: 84%;
+	padding: 11px 15px;
+	border: 1px solid var(--aisle-line, #EDEEEF);
+	border-radius: 14px;
+	border-bottom-left-radius: 5px;
+	background-color: var(--aisle-surface, #FFFFFF);
+	color: var(--aisle-text, #1D2433);
+	font-size: 14px;
+	line-height: 1.5;
+}
+
+.aisle-block-preview__chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 7px;
+	margin-top: 14px;
+}
+
+.aisle-block-preview__chip {
+	padding: 8px 14px;
+	border: 1px solid var(--aisle-line-strong, #C9CCCF);
+	border-radius: 17px;
+	background-color: var(--aisle-surface, #FFFFFF);
+	color: var(--aisle-text, #1D2433);
+	font-size: 12.5px;
+	font-weight: 600;
+}
+
+.aisle-block-preview__foot {
+	flex: 0 0 auto;
+	padding: 12px 16px;
+	border-top: 1px solid var(--aisle-line, #EDEEEF);
+	background-color: var(--aisle-surface, #FFFFFF);
+	color: var(--aisle-text-soft, #5E636E);
+	font-size: 12.5px;
+	font-style: italic;
+	text-align: center;
+}
+
+.aisle-block-preview__note {
+	margin: 12px 0;
+	color: var(--aisle-text-soft, #5E636E);
+	font-size: 12px;
+}

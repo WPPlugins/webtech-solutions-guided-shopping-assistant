@@ -1,0 +1,1906 @@
+# Copyright (C) 2026 Webtech Solutions LLC
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Webtech Solutions Guided Shopping Assistant 1.0.16\n"
+"Report-Msgid-Bugs-To: https://webtechdigitalsolutions.com/\n"
+"POT-Creation-Date: 2026-11-30 17:34+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: webtech-solutions-guided-shopping-assistant\n"
+
+#. translators: 1: the phrase mapped, 2: the search words it now maps to.
+#: includes/admin.php:630
+msgid "\"%1$s\" now maps to %2$s. The next customer who types it will find something."
+msgstr ""
+
+#. translators: %s is the phrase removed from the queue.
+#: includes/admin.php:645
+msgid "\"%s\" removed from the list. It will come back if customers keep asking."
+msgstr ""
+
+#. translators: %s is a number field.
+#: includes/settings.php:474
+msgid "\"2 to 5 of us\" counts as %s people"
+msgstr ""
+
+#. translators: %s is a number field.
+#: includes/settings.php:483
+msgid "\"6 or more\" counts as %s people"
+msgstr ""
+
+#. translators: 1: products added to the cart, 2: products on the list.
+#: includes/admin.php:391
+msgid "%1$d of %2$d"
+msgstr ""
+
+#. translators: 1: a number of products, e.g. "14 products". 2: the units across them, e.g. "24 items".
+#: includes/conversation.php:2416
+msgid "%1$s (%2$s)"
+msgstr ""
+
+#. translators: 1: assisted revenue, 2: total store revenue.
+#: includes/dashboard.php:149 includes/dashboard.php:167
+msgid "%1$s of %2$s"
+msgstr ""
+
+#. translators: 1: converted conversations, 2: conversations that reached a list.
+#: includes/dashboard.php:289
+msgid "%1$s of %2$s conversations that got as far as a list"
+msgstr ""
+
+#. translators: 1: a number of products, 2: a date and time.
+#: includes/wizard.php:211
+msgid "%1$s products indexed, last built %2$s. The assistant is live on your store, and the index is rebuilt every night."
+msgstr ""
+
+#. translators: 1: e.g. "14 products". 2: the shopper's budget, a formatted money amount.
+#: includes/bootstrap.php:1161
+msgid "%1$s · budget %2$s"
+msgstr ""
+
+#. translators: 1: a number of products, 2: the reason they were skipped.
+#: includes/wizard.php:269
+msgid "%1$s — %2$s"
+msgstr ""
+
+#. translators: %d is a number of units, counting each of a quantity separately.
+#: includes/conversation.php:2420
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d is a number of vocabulary entries.
+#: includes/wizard.php:604
+msgid "%d phrase"
+msgid_plural "%d phrases"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d is a number of different products.
+#: includes/bootstrap.php:1154 includes/conversation.php:2409
+msgid "%d product"
+msgid_plural "%d products"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d is a number of products already in the shopper's cart.
+#: includes/conversation.php:2451
+msgid "%d product already in your cart stays on it."
+msgid_plural "%d products already in your cart stay on it."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d is a number of products.
+#: includes/bootstrap.php:2206
+msgid "%d product could not be added. The reason is under it."
+msgid_plural "%d products could not be added. The reason is under each one."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d is a number of products.
+#: includes/bootstrap.php:2199
+msgid "%d product could not be added: not enough in stock."
+msgid_plural "%d products could not be added: not enough in stock."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d is the number of products added to the search index.
+#: includes/wizard.php:121
+msgid "%d product indexed."
+msgid_plural "%d products indexed."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s is a number of days.
+#: includes/analytics.php:584
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s is the active theme's name.
+#: includes/settings.php:242
+msgid "%s does not publish a colour palette, so the assistant is using its own defaults. Choose \"Set my own\" to pick colours yourself."
+msgstr ""
+
+#. translators: %s is a number of hours.
+#: includes/analytics.php:578
+msgid "%s hour"
+msgid_plural "%s hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s is a number of minutes.
+#: includes/analytics.php:562
+msgid "%s minute"
+msgid_plural "%s minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s is a number of products.
+#: includes/wizard.php:254
+msgid "%s product was not added to the index."
+msgid_plural "%s products were not added to the index."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s is a number of seconds.
+#: includes/analytics.php:556
+msgid "%s second"
+msgid_plural "%s seconds"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s is a number of learned words.
+#: includes/wizard.php:541
+msgid "%s word learned from your products"
+msgid_plural "%s words learned from your products"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/conversation.php:205
+msgid "2 to 5 of us"
+msgstr ""
+
+#: includes/conversation.php:206
+msgid "6 or more"
+msgstr ""
+
+#: includes/conversation.php:473
+msgid "A budget, if you have one…"
+msgstr ""
+
+#: includes/wizard.php:231
+msgid "A few seconds per hundred products. Rebuild after a large import rather than waiting for the night."
+msgstr ""
+
+#: includes/admin.php:691
+msgid "Action"
+msgstr ""
+
+#: includes/frontend.php:256
+msgid "Add"
+msgstr ""
+
+#: includes/frontend.php:262 includes/settings.php:679
+msgid "Add all to cart"
+msgstr ""
+
+#: includes/admin.php:745
+msgid "Add an entry"
+msgstr ""
+
+#: includes/admin.php:807
+msgid "Add entry"
+msgstr ""
+
+#: includes/admin.php:727
+msgid "Add mapping"
+msgstr ""
+
+#: includes/conversation.php:342
+msgid "Add something else"
+msgstr ""
+
+#: includes/frontend.php:281
+msgid "Add to list"
+msgstr ""
+
+#: includes/admin.php:363
+msgid "Added to cart"
+msgstr ""
+
+#: includes/frontend.php:272
+msgid "Added to your cart."
+msgstr ""
+
+#: includes/admin.php:597
+msgid "Added. Try it on the Search Test page."
+msgstr ""
+
+#: includes/frontend.php:269
+msgid "Adding to cart…"
+msgstr ""
+
+#: includes/frontend.php:268
+msgid "Adding…"
+msgstr ""
+
+#: includes/settings.php:605
+msgid "Admin menu name"
+msgstr ""
+
+#: includes/settings.php:402
+msgid "After a customer says what they are looking for, the assistant can ask a little more before it builds the list. Every extra question is a place to give up, so it asks as few as it can — but a store where budget or size genuinely changes the answer should say so here."
+msgstr ""
+
+#: includes/conversation.php:1167
+msgid "Alcoholic"
+msgstr ""
+
+#: includes/conversation.php:1189
+msgid "Alcoholic drinks"
+msgstr ""
+
+#: includes/admin.php:281
+msgid "All conversations"
+msgstr ""
+
+#: includes/admin.php:385
+msgid "All of it"
+msgstr ""
+
+#: includes/frontend.php:280
+msgid "Also worth a look"
+msgstr ""
+
+#. translators: %s is a comma-separated list of amounts, e.g. 20, 50, 100
+#: includes/settings.php:446
+msgid "Amounts only, separated by commas — the assistant writes the label and uses your store currency. Leave this empty and it works out %s from what you charge, and scales them up when a shopper chooses several categories."
+msgstr ""
+
+#: includes/admin.php:123
+msgid "Analytics"
+msgstr ""
+
+#. translators: %s is the name of a question the assistant asked.
+#: includes/privacy.php:208
+msgid "Answer: %s"
+msgstr ""
+
+#: includes/conversation.php:1194
+msgid "Antiseptic alcohol"
+msgstr ""
+
+#: includes/admin.php:471
+msgid "Any category"
+msgstr ""
+
+#: includes/admin.php:487
+msgid "Any gender"
+msgstr ""
+
+#: includes/settings.php:218
+msgid "Appearance"
+msgstr ""
+
+#: includes/conversation.php:477
+msgid "Ask for something else…"
+msgstr ""
+
+#. translators: %d is the maximum number of brackets.
+#: includes/settings.php:461
+msgid "Asked as:"
+msgstr ""
+
+#: includes/dashboard.php:324
+msgid "Asked for, and not found"
+msgstr ""
+
+#: includes/settings.php:421
+msgid "Asked in the order shown. Narrowing before pricing is how a shop assistant asks; putting budget first makes the later answers feel like haggling."
+msgstr ""
+
+#: assets/block-editor.js:54 includes/admin.php:296
+msgid "Assistant"
+msgstr ""
+
+#: includes/dashboard.php:90
+msgid "Assisted revenue"
+msgstr ""
+
+#. translators: %s is a number field.
+#: includes/settings.php:501
+msgid "At most %s of any one product"
+msgstr ""
+
+#. translators: %s is a number field.
+#: includes/settings.php:510
+msgid "At most %s products from one budget"
+msgstr ""
+
+#: includes/dashboard.php:208
+msgid "Average"
+msgstr ""
+
+#: includes/dashboard.php:234
+msgid "Basket size"
+msgstr ""
+
+#: includes/gating.php:225
+msgid "Basket upsells"
+msgstr ""
+
+#: includes/settings.php:61
+msgid "Body text inside the panel."
+msgstr ""
+
+#. translators: %s is a number of orders.
+#: includes/dashboard.php:269
+msgid "Both figures are whole order totals, this month. The question being answered is whether a customer who used the assistant spent more overall — so comparing only the assisted lines against whole orders would not be a fair comparison."
+msgstr ""
+
+#: includes/theme.php:84
+msgid "Bottom left"
+msgstr ""
+
+#: includes/theme.php:83
+msgid "Bottom right"
+msgstr ""
+
+#: includes/settings.php:52
+msgid "Bubble and buttons"
+msgstr ""
+
+#: includes/settings.php:316
+msgid "Bubble icon"
+msgstr ""
+
+#: includes/admin.php:197 includes/privacy.php:301
+msgid "Budget"
+msgstr ""
+
+#: includes/settings.php:432
+msgid "Budget brackets"
+msgstr ""
+
+#. translators: %s is the budget the customer stated, if any.
+#: includes/bootstrap.php:1533
+msgid "Budget: %s"
+msgstr ""
+
+#: includes/admin.php:462
+msgid "Build or rebuild it on the Setup screen."
+msgstr ""
+
+#: includes/wizard.php:228
+msgid "Build the index now"
+msgstr ""
+
+#: includes/conversation.php:380
+msgid "Cancel"
+msgstr ""
+
+#: includes/admin.php:777 includes/admin.php:786 includes/admin.php:830
+msgid "Categories"
+msgstr ""
+
+#: includes/conversation.php:346
+msgid "Change budget"
+msgstr ""
+
+#: includes/conversation.php:712
+msgid "Choose \"Add something else\" and I will show you what I have."
+msgstr ""
+
+#: includes/frontend.php:251
+msgid "Choose one or more"
+msgstr ""
+
+#: includes/frontend.php:278
+msgid "Clear the list"
+msgstr ""
+
+#: includes/admin.php:740
+msgid "Clear this list"
+msgstr ""
+
+#. translators: %d is the number of products on the shopper's list.
+#: includes/bootstrap.php:1178
+msgid "Clear your list of %d product? Anything already in your cart stays there."
+msgid_plural "Clear your list of %d products? Anything already in your cart stays there."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/frontend.php:279
+msgid "Clear your list? Anything already in your cart stays there."
+msgstr ""
+
+#: includes/frontend.php:234
+msgid "Close"
+msgstr ""
+
+#: includes/admin.php:206
+msgid "Closed"
+msgstr ""
+
+#: includes/packs.php:102
+msgid "Clothing & footwear"
+msgstr ""
+
+#: includes/conversation.php:1177
+msgid "Coffee & tea"
+msgstr ""
+
+#: includes/settings.php:222
+msgid "Colours"
+msgstr ""
+
+#: assets/block-editor.js:68
+msgid "Colours, the panel title and the greeting come from your Shopping Assistant settings, so every placement stays consistent."
+msgstr ""
+
+#: includes/admin.php:773
+msgid "Comma separated. Use the words your own product names and descriptions use — those are what the search can find."
+msgstr ""
+
+#: includes/admin.php:198 includes/privacy.php:297
+msgid "Contact"
+msgstr ""
+
+#. translators: %s is the contact detail the customer typed into the chat.
+#: includes/bootstrap.php:1531
+msgid "Contact given in chat: %s"
+msgstr ""
+
+#: includes/frontend.php:255
+msgid "Continue"
+msgstr ""
+
+#: includes/settings.php:377
+msgid "Conversation"
+msgstr ""
+
+#. translators: %d is the internal conversation id, for support lookups.
+#: includes/bootstrap.php:1540
+msgid "Conversation ID: %d"
+msgstr ""
+
+#: includes/admin.php:139 includes/admin.php:260 includes/dashboard.php:99
+msgid "Conversations"
+msgstr ""
+
+#: includes/privacy.php:443
+msgid "Conversations from customers who are signed in can be exported and erased through the site's existing personal-data tools. Conversations from customers who were not signed in are identified only by a browser cookie and cannot be looked up by email address."
+msgstr ""
+
+#: includes/dashboard.php:301
+msgid "Conversations where somebody opened the panel and closed it again are not counted — they never got far enough to buy anything, and including them would make this figure move with curiosity rather than with how well the assistant sells."
+msgstr ""
+
+#: includes/privacy.php:219
+msgid "Conversations you had with the shopping assistant on this store."
+msgstr ""
+
+#: includes/dashboard.php:276
+msgid "Conversion"
+msgstr ""
+
+#: includes/bootstrap.php:1706
+msgid "Could not start a session. Please reload the page."
+msgstr ""
+
+#: includes/admin.php:134 includes/admin.php:182
+msgid "Custom Orders"
+msgstr ""
+
+#. translators: 1: custom order number, 2: customer name.
+#: includes/bootstrap.php:1514
+msgid "Custom order %1$d for %2$s"
+msgstr ""
+
+#. translators: %d is the custom order number.
+#: includes/bootstrap.php:1525
+msgid "Custom order number: %d"
+msgstr ""
+
+#: includes/gating.php:221
+msgid "Custom order requests"
+msgstr ""
+
+#: includes/wizard.php:476
+msgid "Custom orders"
+msgstr ""
+
+#: includes/wizard.php:102
+msgid "Custom orders are off. Customers will not be offered them."
+msgstr ""
+
+#: includes/wizard.php:101
+msgid "Custom orders are on. Requests will be emailed to that address."
+msgstr ""
+
+#: includes/wizard.php:94
+msgid "Custom orders need an email address that works — they have been left switched off."
+msgstr ""
+
+#: includes/admin.php:195 includes/admin.php:296 includes/admin.php:359
+msgid "Customer"
+msgstr ""
+
+#: includes/admin.php:282
+msgid "Customer:"
+msgstr ""
+
+#. translators: %s is the customer's name.
+#: includes/bootstrap.php:1527
+msgid "Customer: %s"
+msgstr ""
+
+#. translators: %s is a number of conversations.
+#: includes/dashboard.php:68
+msgid "Customers are using the assistant — %s conversations have reached a list this month — but none of those baskets have become a paid order yet. Revenue appears here as soon as one does."
+msgstr ""
+
+#: includes/admin.php:677
+msgid "Customers asked for these and found nothing"
+msgstr ""
+
+#: includes/gating.php:222
+msgid "Customers can ask for something you do not stock, and it reaches you as a lead with their budget and contact details."
+msgstr ""
+
+#: includes/dashboard.php:328
+msgid "Customers typed these and the assistant had nothing to offer. Each one is either a product worth stocking or a word worth teaching it on the Needs Map screen."
+msgstr ""
+
+#: includes/settings.php:589
+msgid "Delete all of the assistant's data when the plugin is deleted"
+msgstr ""
+
+#: includes/settings.php:585
+msgid "Deleting the plugin"
+msgstr ""
+
+#: includes/conversation.php:270
+msgid "Describe what I need"
+msgstr ""
+
+#: includes/gating.php:402
+msgid "Do not show this again"
+msgstr ""
+
+#: includes/conversation.php:298
+msgid "Doesn't matter"
+msgstr ""
+
+#: includes/privacy.php:293
+msgid "Email"
+msgstr ""
+
+#. translators: %s is a number of orders.
+#: includes/dashboard.php:252
+msgid "Every order in the store"
+msgstr ""
+
+#: includes/wizard.php:528
+msgid "Every time the index is built, the assistant reads your products and works out which words belong to which part of your shop. Nothing to set up — this is what it found."
+msgstr ""
+
+#. translators: %s is a formatted money amount, e.g. $42.00
+#: includes/conversation.php:2379
+msgid "Everything I found costs more than the %s you have left.\\n\\nRaise the budget, or remove something from the list first."
+msgstr ""
+
+#: includes/frontend.php:271
+msgid "Everything on your list is in your cart."
+msgstr ""
+
+#: includes/wizard.php:355
+msgid "Find a category"
+msgstr ""
+
+#: includes/admin.php:488 includes/conversation.php:290
+msgid "For men"
+msgstr ""
+
+#: includes/admin.php:489 includes/conversation.php:294
+msgid "For women"
+msgstr ""
+
+#: includes/privacy.php:248
+msgid "From"
+msgstr ""
+
+#: includes/admin.php:581
+msgid "Give it a phrase first."
+msgstr ""
+
+#: includes/bootstrap.php:1199 includes/frontend.php:263
+msgid "Go to checkout"
+msgstr ""
+
+#: includes/conversation.php:721
+msgid "Got it. Do you have a budget in mind?"
+msgstr ""
+
+#: includes/settings.php:346
+msgid "Greeting"
+msgstr ""
+
+#: includes/settings.php:468
+msgid "Group sizes"
+msgstr ""
+
+#: includes/admin.php:282 includes/admin.php:400
+msgid "Guest"
+msgstr ""
+
+#: assets/block-editor.js:56
+msgid "Height"
+msgstr ""
+
+#: includes/conversation.php:536
+msgid "Hello. I can put a shopping list together for you and add it straight to your cart.\\n\\nWhat are you looking for?"
+msgstr ""
+
+#: includes/conversation.php:524
+msgid "Hello. The assistant is still being set up and cannot search the shop yet. Please check back shortly."
+msgstr ""
+
+#: includes/conversation.php:520
+msgid "Hello. The assistant is still being set up, but you can tell me about anything you need that the shop doesn't stock."
+msgstr ""
+
+#. translators: 1: the new budget, e.g. "$100". 2: what the list holds, e.g. "4 products". 3: its total, a formatted money amount.
+#: includes/conversation.php:2429
+msgid "Here's a new list for under %1\\$s: %2\\$s, %3\\$s.\\n\\nAdd them to your cart below."
+msgstr ""
+
+#. translators: 1: what the customer asked for, 2: their stated budget, 3: how to reach them.
+#: includes/conversation.php:2855
+msgid "Here's what I'll send to the team:\\n\\n• %1\\$s\\n• Budget: %2\\$s\\n• Contact: %3\\$s\\n\\nThey will get back to you with a price and availability."
+msgstr ""
+
+#. translators: 1: what the list holds, e.g. "4 products" or "14 products (24 items)". 2: its total, a formatted money amount.
+#: includes/conversation.php:2437
+msgid "Here's your list: %1\\$s, %2\\$s.\\n\\nAdd them to your cart below."
+msgstr ""
+
+#: includes/packs.php:135
+msgid "Home & living"
+msgstr ""
+
+#. translators: %s is a number field.
+#: includes/settings.php:516
+msgid "How far the assistant goes to use a shopper's budget. Shoppers can still change any quantity themselves, up to what you have in stock."
+msgstr ""
+
+#: includes/dashboard.php:188
+msgid "How long it takes"
+msgstr ""
+
+#: includes/sequence.php:52
+msgid "How many people are you buying for?"
+msgstr ""
+
+#: includes/conversation.php:728
+msgid "How should we reach you? A phone number or an email is fine."
+msgstr ""
+
+#. translators: 1: what was added, e.g. "3 products". 2: the whole list's new total, a formatted money amount.
+#: includes/conversation.php:2443
+msgid "I added %1$s to your list, which now comes to %2$s."
+msgstr ""
+
+#: includes/conversation.php:2872
+msgid "I can't send that one through. Anything else I can help with?"
+msgstr ""
+
+#: includes/conversation.php:2844
+msgid "I can't take a request for that one — it's not something we can supply. Anything else I can help with?"
+msgstr ""
+
+#. translators: %s is an example amount, e.g. $250
+#: includes/conversation.php:1096
+msgid "I need that as a number — %s, for example. Or choose one of the amounts below."
+msgstr ""
+
+#: includes/admin.php:358 includes/admin.php:521
+msgid "ID"
+msgstr ""
+
+#: includes/frontend.php:240
+msgid "In cart"
+msgstr ""
+
+#: includes/frontend.php:270
+msgid "In your cart"
+msgstr ""
+
+#: includes/dashboard.php:98
+msgid "Items"
+msgstr ""
+
+#. translators: 1: assisted revenue, 2: total store revenue.
+#: includes/dashboard.php:158
+msgid "Items the assistant put in the basket"
+msgstr ""
+
+#: includes/conversation.php:204
+msgid "Just me"
+msgstr ""
+
+#: includes/frontend.php:277
+msgid "Keep my list"
+msgstr ""
+
+#. translators: %d is the number of days transcripts are kept before deletion.
+#: includes/admin.php:321
+msgid "Kept for %d day, then deleted automatically."
+msgid_plural "Kept for %d days, then deleted automatically."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin.php:364
+msgid "Last active"
+msgstr ""
+
+#: includes/dashboard.php:340
+msgid "Last asked"
+msgstr ""
+
+#: includes/settings.php:340
+msgid "Leave this empty to use the default, which is translated into your customer's language."
+msgstr ""
+
+#: includes/frontend.php:260
+msgid "Left in budget"
+msgstr ""
+
+#: includes/wizard.php:488
+msgid "Let customers request something you do not stock"
+msgstr ""
+
+#: includes/admin.php:671
+msgid "Links what a customer types to what your shop stocks. The assistant already knows a set of everyday phrases; anything added here sits on top of them. The searches that found nothing are listed first — add an entry for whatever keeps coming up."
+msgstr ""
+
+#: includes/settings.php:495
+msgid "List size"
+msgstr ""
+
+#: includes/frontend.php:258
+msgid "List total"
+msgstr ""
+
+#: includes/admin.php:362
+msgid "List value"
+msgstr ""
+
+#: includes/settings.php:227
+msgid "Match my theme"
+msgstr ""
+
+#: includes/admin.php:497
+msgid "Max price"
+msgstr ""
+
+#. translators: %s is a number of orders.
+#: includes/dashboard.php:225
+msgid "Measured from the moment a conversation started to the first paid order it produced. \"Usually takes\" is the middle value rather than the average, because one customer who leaves the panel open for three days and then buys will drag an average into the tens of hours while everybody else took a few minutes. A large gap between the two is worth noticing: it means the assistant is being used as a shortlist to come back to as much as a way to check out now."
+msgstr ""
+
+#: includes/privacy.php:252
+msgid "Message"
+msgstr ""
+
+#: includes/admin.php:360
+msgid "Messages"
+msgstr ""
+
+#: includes/privacy.php:188
+msgid "Messages sent"
+msgstr ""
+
+#: includes/dashboard.php:95
+msgid "Month"
+msgstr ""
+
+#: includes/admin.php:685
+msgid "Most-asked first. Where something in your own catalogue looks like a match, the assistant suggests it — accept it and the next customer who types that phrase finds it. Where nothing does, that is usually a product worth stocking rather than a word worth teaching."
+msgstr ""
+
+#: includes/privacy.php:289
+msgid "Name"
+msgstr ""
+
+#: includes/settings.php:354 includes/theme.php:871
+msgid "Need a hand?"
+msgstr ""
+
+#: includes/admin.php:141 includes/admin.php:665
+msgid "Needs Map"
+msgstr ""
+
+#: includes/admin.php:508
+msgid "Needs-map entries matched:"
+msgstr ""
+
+#. translators: %d is how many categories are suggested.
+#: includes/wizard.php:345
+msgid "Neither saves anything on its own — they only tick the boxes below. Press Save when the column looks right."
+msgstr ""
+
+#: includes/settings.php:562
+msgid "Never on the checkout. A Shopping Assistant block you place on a page always shows there, whichever you choose."
+msgstr ""
+
+#: includes/admin.php:203
+msgid "New"
+msgstr ""
+
+#: includes/dashboard.php:195
+msgid "No assisted orders to time yet this month."
+msgstr ""
+
+#: includes/conversation.php:368
+msgid "No budget in mind"
+msgstr ""
+
+#: includes/dashboard.php:319
+msgid "No conversations this month yet."
+msgstr ""
+
+#: includes/admin.php:315
+msgid "No conversations yet."
+msgstr ""
+
+#: includes/admin.php:189
+msgid "No custom orders yet."
+msgstr ""
+
+#: includes/dashboard.php:131
+msgid "No paid orders this month yet, so there is no share to work out. This fills in with the first one."
+msgstr ""
+
+#: includes/conversation.php:609
+msgid "No problem — we can source things we don't list.\\n\\nTell me what you need and how many."
+msgstr ""
+
+#: includes/wizard.php:435
+msgid "No product categories with products in them were found. Add some categories to your products and reload this page."
+msgstr ""
+
+#: includes/dashboard.php:63
+msgid "No sales attributed yet."
+msgstr ""
+
+#: includes/admin.php:194
+msgid "No."
+msgstr ""
+
+#: includes/privacy.php:442
+msgid "None of this is sent anywhere. The assistant makes no external requests, uses no third-party service, and no data leaves this server."
+msgstr ""
+
+#: includes/admin.php:387
+msgid "None yet"
+msgstr ""
+
+#. translators: %d is the number of phrases the assistant ships with.
+#: includes/admin.php:818
+msgid "None yet. The %d phrase the assistant ships with is still active."
+msgid_plural "None yet. The %d phrases the assistant ships with are still active."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin.php:151
+msgid "Not allowed."
+msgstr ""
+
+#: includes/wizard.php:205
+msgid "Not built yet. Shoppers do not see the assistant until it has read your catalogue once."
+msgstr ""
+
+#: includes/wizard.php:469
+msgid "Not changed yet, so the assistant keeps this list up to date with your catalogue on its own."
+msgstr ""
+
+#. translators: %d is how many of this product are in the cart.
+#: includes/bootstrap.php:2160
+msgid "Not enough in stock to add."
+msgstr ""
+
+#. translators: %d is how many of this product are in the cart.
+#: includes/bootstrap.php:2157
+msgid "Not enough in stock: %d is in your cart."
+msgid_plural "Not enough in stock: %d are in your cart."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin.php:268
+msgid "Not found."
+msgstr ""
+
+#: aisle-guided-shopping.php:233
+msgid "Not running: Guided Shopping Assistant Pro is active on this site, and only one copy runs at a time. You can delete this copy — your settings and data are kept."
+msgstr ""
+
+#: aisle-guided-shopping.php:234
+msgid "Not running: another copy of this plugin loaded first, and only one copy runs at a time. Deactivate the other copy to use this one."
+msgstr ""
+
+#: includes/admin.php:730
+msgid "Not stocking it"
+msgstr ""
+
+#. translators: %s is a formatted money amount, e.g. $42.00
+#: includes/conversation.php:2129
+msgid "Nothing came up for that under %s, which is what is left of your budget.\\n\\nTry different words, raise the budget, or I can put in a request for it."
+msgstr ""
+
+#. translators: %s is a formatted money amount, e.g. $42.00
+#: includes/conversation.php:2132
+msgid "Nothing came up for that.\\n\\nTry different words, or I can put in a request for it."
+msgstr ""
+
+#: includes/dashboard.php:81
+msgid "Nothing here is estimated — every number comes from real order lines the assistant added."
+msgstr ""
+
+#: includes/needs-map.php:986
+msgid "Nothing in your catalogue looks like this phrase, so there is nothing to map it to yet. This is usually a product worth stocking rather than a word worth teaching."
+msgstr ""
+
+#: includes/admin.php:716
+msgid "Nothing in your catalogue looks like this."
+msgstr ""
+
+#: includes/admin.php:513
+msgid "Nothing matched. It has been added to the list on the Needs Map screen, where you can map it to products you stock."
+msgstr ""
+
+#: includes/dashboard.php:367
+msgid "Nothing recorded — every search so far has found something."
+msgstr ""
+
+#: includes/admin.php:681
+msgid "Nothing waiting. Every search so far has found something."
+msgstr ""
+
+#: includes/frontend.php:276
+msgid "Nothing was added — the shop did not answer. Check your connection and try again."
+msgstr ""
+
+#: includes/privacy.php:412
+msgid "Nothing was found for this email address. Conversations from customers who were not signed in are identified only by a browser cookie, so they cannot be looked up by email."
+msgstr ""
+
+#: includes/wizard.php:572
+msgid "Nothing yet — build the search index and the assistant will read your catalogue."
+msgstr ""
+
+#: includes/settings.php:592
+msgid "Off unless you tick it, so deleting the plugin — to reinstall it, or by mistake — keeps your settings, conversations, Needs Map and search index for when it comes back. Tick it before deleting the plugin for good, and everything it created is removed. Deactivating never deletes anything."
+msgstr ""
+
+#. translators: %s is a category name.
+#: includes/wizard.php:408
+msgid "Offer %s"
+msgstr ""
+
+#: includes/wizard.php:332
+msgid "Offer every category"
+msgstr ""
+
+#: includes/wizard.php:381
+msgid "Offer it"
+msgstr ""
+
+#. translators: %d is how many categories are suggested.
+#: includes/wizard.php:339
+msgid "Offer just the %d suggested"
+msgstr ""
+
+#: includes/settings.php:531
+msgid "Offer products that are on backorder"
+msgstr ""
+
+#: includes/wizard.php:484
+msgid "Offer them"
+msgstr ""
+
+#: includes/settings.php:575
+msgid "On a small screen the open assistant covers most of the page. Untick this if your theme already has something in that corner."
+msgstr ""
+
+#: includes/settings.php:554
+msgid "On every page"
+msgstr ""
+
+#: includes/admin.php:361
+msgid "On list"
+msgstr ""
+
+#: includes/wizard.php:579
+msgid "On top of what it learned above, the assistant ships three vocabularies of trade language — the words customers use that never appear in a product title. It picks these from your categories; change them if it guessed wrong."
+msgstr ""
+
+#: includes/frontend.php:238
+msgid "One fewer"
+msgstr ""
+
+#: includes/gating.php:226
+msgid "One matching suggestion alongside a finished basket, offered only when the budget has room for it."
+msgstr ""
+
+#: includes/frontend.php:239
+msgid "One more"
+msgstr ""
+
+#: includes/conversation.php:2779
+msgid "One more that goes well with this, if you want it."
+msgstr ""
+
+#: includes/settings.php:558
+msgid "Only on shop pages — the shop, products, product categories and the cart"
+msgstr ""
+
+#: includes/dashboard.php:117
+msgid "Only the lines the assistant added are counted, not the whole order — so an order where a customer added two things themselves and took one suggestion counts as one item here. Revenue is the line total after discounts and before tax, which is the basis WooCommerce reports net sales on."
+msgstr ""
+
+#: includes/admin.php:993
+msgid "Open Setup"
+msgstr ""
+
+#: assets/block-editor.js:74
+msgid "Open Shopping Assistant settings"
+msgstr ""
+
+#: includes/dashboard.php:374
+msgid "Open the Needs Map"
+msgstr ""
+
+#: includes/frontend.php:232
+msgid "Open the shopping assistant"
+msgstr ""
+
+#: includes/settings.php:381
+msgid "Opening message"
+msgstr ""
+
+#: includes/wizard.php:60
+msgid "Opening question saved."
+msgstr ""
+
+#: includes/frontend.php:246
+msgid "Option"
+msgstr ""
+
+#: includes/admin.php:804
+msgid "Optional. When chosen, only products in these categories match. Choosing a category includes everything inside it."
+msgstr ""
+
+#: includes/conversation.php:479
+msgid "Or type your own amount…"
+msgstr ""
+
+#: includes/admin.php:205
+msgid "Ordered"
+msgstr ""
+
+#: includes/dashboard.php:97
+msgid "Orders"
+msgstr ""
+
+#: includes/dashboard.php:239
+msgid "Orders that used the assistant"
+msgstr ""
+
+#: includes/dashboard.php:140
+msgid "Orders the assistant helped build"
+msgstr ""
+
+#: includes/frontend.php:259
+msgid "Over budget by"
+msgstr ""
+
+#: includes/settings.php:64
+msgid "Panel background"
+msgstr ""
+
+#: includes/settings.php:56
+msgid "Panel header"
+msgstr ""
+
+#: includes/settings.php:329
+msgid "Panel title"
+msgstr ""
+
+#: includes/conversation.php:475
+msgid "Phone number or email…"
+msgstr ""
+
+#: includes/settings.php:568
+msgid "Phones"
+msgstr ""
+
+#: includes/admin.php:767 includes/admin.php:828
+msgid "Phrase"
+msgstr ""
+
+#: includes/bootstrap.php:1781
+msgid "Please type a message."
+msgstr ""
+
+#: includes/settings.php:303
+msgid "Position"
+msgstr ""
+
+#: includes/settings.php:671
+msgid "Preview"
+msgstr ""
+
+#: includes/admin.php:520
+msgid "Price"
+msgstr ""
+
+#: includes/admin.php:519
+msgid "Product"
+msgstr ""
+
+#: includes/wizard.php:383
+msgid "Products"
+msgstr ""
+
+#: includes/settings.php:535
+msgid "Products out of stock are never offered. This decides whether a product you allow backorders on counts as available."
+msgstr ""
+
+#: includes/settings.php:369
+msgid "Puts the colours, position, icon and wording above back to how they shipped. Everything else on this screen is saved as it stands."
+msgstr ""
+
+#: includes/frontend.php:267
+msgid "Quantity"
+msgstr ""
+
+#: includes/theme.php:71
+msgid "Question mark"
+msgstr ""
+
+#: includes/settings.php:397
+msgid "Questions"
+msgstr ""
+
+#: includes/admin.php:204
+msgid "Quoted"
+msgstr ""
+
+#: includes/dashboard.php:281
+msgid "Reached a list, then ordered"
+msgstr ""
+
+#: includes/admin.php:407
+msgid "Read"
+msgstr ""
+
+#. translators: 1: products read so far, 2: products in the catalogue.
+#: includes/admin.php:960
+msgid "Reading your catalogue in the background — %1$s of %2$s products so far. The assistant appears on your store as soon as it finishes."
+msgstr ""
+
+#. translators: 1: products read so far, 2: products in the catalogue.
+#: includes/wizard.php:199
+msgid "Reading your catalogue in the background: %1$s of %2$s products. The assistant appears on your store when it finishes — reload this page to see how far it has got."
+msgstr ""
+
+#: includes/wizard.php:227
+msgid "Rebuild the index now"
+msgstr ""
+
+#: includes/privacy.php:281
+msgid "Reference"
+msgstr ""
+
+#. translators: %s is the customer's registered account email, or a note that they were not signed in.
+#: includes/bootstrap.php:1529
+msgid "Registered email: %s"
+msgstr ""
+
+#: includes/settings.php:189
+msgid "Reload any admin page to see the menu name change."
+msgstr ""
+
+#: includes/admin.php:848 includes/frontend.php:257
+msgid "Remove"
+msgstr ""
+
+#: includes/admin.php:662
+msgid "Removed."
+msgstr ""
+
+#: includes/gating.php:230
+msgid "Rename the admin menu, so a store you built for a client carries your name rather than ours."
+msgstr ""
+
+#: includes/privacy.php:277
+msgid "Requests you sent the store for something it did not stock."
+msgstr ""
+
+#: includes/privacy.php:397
+msgid "Requests you sent the store have been stripped of your name, email address and message. The reference and status were kept so the store can close any request still open."
+msgstr ""
+
+#: includes/wizard.php:506
+msgid "Required. Custom orders cannot be switched on without an address that works, because the whole feature is an email."
+msgstr ""
+
+#: includes/settings.php:366
+msgid "Reset appearance to defaults"
+msgstr ""
+
+#: includes/dashboard.php:96
+msgid "Revenue"
+msgstr ""
+
+#: includes/wizard.php:109
+msgid "Reverted to the categories found in your catalogue."
+msgstr ""
+
+#: includes/gating.php:217
+msgid "Sales analytics"
+msgstr ""
+
+#: includes/wizard.php:456
+msgid "Save"
+msgstr ""
+
+#: includes/wizard.php:514
+msgid "Save custom orders"
+msgstr ""
+
+#: includes/wizard.php:617
+msgid "Save packs"
+msgstr ""
+
+#: includes/settings.php:639
+msgid "Save settings"
+msgstr ""
+
+#: includes/admin.php:518
+msgid "Score"
+msgstr ""
+
+#: includes/admin.php:498
+msgid "Search"
+msgstr ""
+
+#: includes/admin.php:140 includes/admin.php:441
+msgid "Search Test"
+msgstr ""
+
+#: includes/wizard.php:220
+msgid "Search index"
+msgstr ""
+
+#: includes/admin.php:771 includes/admin.php:829
+msgid "Search words"
+msgstr ""
+
+#: includes/frontend.php:235
+msgid "Send"
+msgstr ""
+
+#: includes/conversation.php:376
+msgid "Send it"
+msgstr ""
+
+#: includes/conversation.php:741
+msgid "Send it when you are ready."
+msgstr ""
+
+#: includes/wizard.php:494
+msgid "Send requests to"
+msgstr ""
+
+#: includes/privacy.php:244 includes/privacy.php:285
+msgid "Sent"
+msgstr ""
+
+#. translators: %d is the custom order reference number.
+#: includes/conversation.php:2896
+msgid "Sent. Your request is custom order %d.\\n\\nThe team will get back to you with a price and availability."
+msgstr ""
+
+#: includes/bootstrap.php:1698
+msgid "Session expired. Please reload the page."
+msgstr ""
+
+#: includes/settings.php:251
+msgid "Set my own"
+msgstr ""
+
+#: includes/settings.php:65
+msgid "Set this to a dark colour for a dark assistant. Everything else adjusts to suit."
+msgstr ""
+
+#: includes/admin.php:146
+msgid "Settings"
+msgstr ""
+
+#: includes/settings.php:166
+msgid "Settings saved, and the appearance put back to the defaults."
+msgstr ""
+
+#: includes/settings.php:167
+msgid "Settings saved."
+msgstr ""
+
+#: includes/admin.php:110
+msgid "Setup"
+msgstr ""
+
+#: includes/dashboard.php:124
+msgid "Share of sales"
+msgstr ""
+
+#: includes/settings.php:209
+msgid "Shopping Assistant settings"
+msgstr ""
+
+#: includes/wizard.php:181
+msgid "Shopping Assistant setup"
+msgstr ""
+
+#: assets/block-editor.js:91 includes/settings.php:337 includes/theme.php:859
+msgid "Shopping assistant"
+msgstr ""
+
+#. translators: %s is the name of a question the assistant asked.
+#: includes/privacy.php:218
+msgid "Shopping assistant conversations"
+msgstr ""
+
+#: includes/privacy.php:239
+msgid "Shopping assistant messages"
+msgstr ""
+
+#: includes/privacy.php:276
+msgid "Shopping assistant requests"
+msgstr ""
+
+#: includes/theme.php:68
+msgid "Shopping bag"
+msgstr ""
+
+#: includes/settings.php:572
+msgid "Show the bubble on phones"
+msgstr ""
+
+#. translators: %d is a number of categories.
+#: includes/wizard.php:364 includes/wizard.php:370
+msgid "Show the other %d category"
+msgid_plural "Show the other %d categories"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/conversation.php:1172
+msgid "Soft drinks"
+msgstr ""
+
+#: includes/settings.php:678
+msgid "Something for a gift"
+msgstr ""
+
+#: includes/frontend.php:264
+msgid "Something went wrong."
+msgstr ""
+
+#: includes/conversation.php:280 includes/conversation.php:353
+msgid "Something you don't stock"
+msgstr ""
+
+#: includes/theme.php:70
+msgid "Sparkle"
+msgstr ""
+
+#: includes/theme.php:67
+msgid "Speech bubble"
+msgstr ""
+
+#: includes/conversation.php:389
+msgid "Start a new list"
+msgstr ""
+
+#: includes/settings.php:363
+msgid "Start again"
+msgstr ""
+
+#: includes/conversation.php:359 includes/frontend.php:233
+msgid "Start over"
+msgstr ""
+
+#: includes/privacy.php:184
+msgid "Started"
+msgstr ""
+
+#: includes/admin.php:283
+msgid "Started:"
+msgstr ""
+
+#: includes/admin.php:741
+msgid "Starts the count again. Nothing else is changed."
+msgstr ""
+
+#: includes/admin.php:199 includes/privacy.php:192 includes/privacy.php:309
+msgid "Status"
+msgstr ""
+
+#: includes/admin.php:176
+msgid "Status updated."
+msgstr ""
+
+#: includes/frontend.php:261
+msgid "Still to add"
+msgstr ""
+
+#: includes/settings.php:522
+msgid "Stock"
+msgstr ""
+
+#: includes/admin.php:690
+msgid "Suggested mapping"
+msgstr ""
+
+#: includes/packs.php:62
+msgid "Supplements & nutrition"
+msgstr ""
+
+#: includes/settings.php:278
+msgid "Taken from your theme, or the assistant's own defaults where your theme sets none. Choose \"Set my own\" to change them."
+msgstr ""
+
+#: includes/conversation.php:924
+msgid "Tell me what you need and I will look."
+msgstr ""
+
+#: includes/conversation.php:2880
+msgid "Tell me what you need first."
+msgstr ""
+
+#: includes/conversation.php:646
+msgid "Tell me what you need — a few words is plenty."
+msgstr ""
+
+#: includes/conversation.php:469
+msgid "Tell me what you need…"
+msgstr ""
+
+#: includes/settings.php:60
+msgid "Text"
+msgstr ""
+
+#: includes/frontend.php:273
+msgid "That change did not go through. Try again."
+msgstr ""
+
+#: includes/frontend.php:274
+msgid "That did not come off your list. Try again."
+msgstr ""
+
+#: includes/bootstrap.php:1376
+msgid "That is a lot of messages in a short time. Please wait a few minutes."
+msgstr ""
+
+#: includes/privacy.php:249
+msgid "The assistant"
+msgstr ""
+
+#: includes/wizard.php:280
+msgid "The assistant adds simple and variable products to a cart. Other types need information it never asked the customer for — a date, a subscription term, a set of choices — so it leaves them alone rather than adding something that would be wrong. Skipped by type:"
+msgstr ""
+
+#: includes/wizard.php:299
+msgid "The assistant asks customers what they are looking for. These are the choices it offers, taken from your product categories and ordered by how much of your catalogue sits behind each one. You can rename them, reorder them, or remove any you would rather not offer."
+msgstr ""
+
+#: includes/admin.php:968
+msgid "The assistant has not read your catalogue yet, so shoppers cannot see it. Build its search index on the Setup screen — it takes a few seconds per hundred products."
+msgstr ""
+
+#: includes/admin.php:973
+msgid "The assistant is live on your store. Check the categories it offers your shoppers on its Setup screen."
+msgstr ""
+
+#. translators: %s is the active theme's name.
+#: includes/settings.php:234
+msgid "The assistant is reading the palette published by %s."
+msgstr ""
+
+#: includes/settings.php:621
+msgid "The assistant your customers see is named on the Appearance section above, and always has been — this only changes what you and your client see in wp-admin."
+msgstr ""
+
+#: includes/settings.php:57
+msgid "The bar across the top of the assistant, and the customer's own messages."
+msgstr ""
+
+#: includes/settings.php:549
+msgid "The bubble"
+msgstr ""
+
+#: includes/settings.php:391
+msgid "The first thing the assistant says when a shopper opens it. Leave it empty for the default above, which is translated into your customer's language; anything you write here is shown exactly as written."
+msgstr ""
+
+#: includes/settings.php:53
+msgid "The floating button, the \"add all to cart\" bar, and every highlight. Usually your brand colour."
+msgstr ""
+
+#. translators: %s is a comma-separated list of the features the Marketplace product adds.
+#: includes/gating.php:395
+msgid "The guided assistant, the search index and the vocabulary packs are all here and are not limited. The Pro version adds %s."
+msgstr ""
+
+#: includes/admin.php:504
+msgid "The index is empty. Build it on the Setup screen."
+msgstr ""
+
+#: includes/admin.php:655
+msgid "The list of searches that found nothing has been cleared."
+msgstr ""
+
+#: assets/block-editor.js:112
+msgid "The live assistant appears here when the page is viewed."
+msgstr ""
+
+#: includes/privacy.php:240
+msgid "The messages exchanged in those conversations."
+msgstr ""
+
+#: includes/conversation.php:556
+msgid "The product search isn't switched on yet, so I can't look anything up for you. Please check back shortly."
+msgstr ""
+
+#: includes/conversation.php:552
+msgid "The product search isn't switched on yet. I can still take a request for anything you need — just tell me."
+msgstr ""
+
+#. translators: 1: a number of products, 2: a date and time, or "never".
+#: includes/admin.php:458
+msgid "The search index holds %1$s products, last built %2$s."
+msgstr ""
+
+#: includes/bootstrap.php:2167
+msgid "The shop would not add this. Try it from the product page."
+msgstr ""
+
+#: includes/privacy.php:441
+msgid "The shopping assistant stores the conversations customers have with it: the answers they give, the list it builds for them, and the messages they type. If a customer asks the store for something it does not stock, their name, email address and request are stored too."
+msgstr ""
+
+#: includes/block.php:273
+msgid "The shopping assistant will appear here once it has finished reading your catalogue — usually within a few minutes of activation. Shoppers see nothing until then. Only shop managers see this note."
+msgstr ""
+
+#: includes/settings.php:357
+msgid "The tooltip beside the bubble, before the customer opens it."
+msgstr ""
+
+#: includes/needs-map.php:920 includes/needs-map.php:964
+msgid "There is no phrase to map."
+msgstr ""
+
+#: includes/dashboard.php:74
+msgid "These figures fill in once customers have used the assistant and their orders have been paid."
+msgstr ""
+
+#: includes/admin.php:688 includes/dashboard.php:338
+msgid "They asked for"
+msgstr ""
+
+#: includes/bootstrap.php:1380
+msgid "This conversation has reached its limit. Start a new list to continue."
+msgstr ""
+
+#: includes/gating.php:390
+msgid "This is the free version of Webtech Solutions Guided Shopping Assistant."
+msgstr ""
+
+#: includes/admin.php:689 includes/dashboard.php:339
+msgid "Times"
+msgstr ""
+
+#: includes/theme.php:69
+msgid "Trolley"
+msgstr ""
+
+#: includes/admin.php:464
+msgid "Try a query"
+msgstr ""
+
+#: includes/dashboard.php:179
+msgid "Two numbers because there is no single honest one, and the truth is between them. The first credits the assistant with the whole basket of any order it helped build, including things the customer added themselves afterwards. The second counts only the exact items the assistant put in the basket, which gives it no credit for an order that happened because a customer found one thing through the assistant and then kept shopping. Both are measured against every paid order this month, and both can be checked against orders you can open and look at."
+msgstr ""
+
+#: includes/conversation.php:482 includes/frontend.php:236
+msgid "Type a message…"
+msgstr ""
+
+#: includes/admin.php:465
+msgid "Type what a customer would type. Category, gender and price are the filters the assistant applies after asking its questions."
+msgstr ""
+
+#. translators: %s is a formatted money amount, e.g. $20
+#: includes/sequence.php:434
+msgid "Under %s"
+msgstr ""
+
+#: includes/bootstrap.php:1951 includes/bootstrap.php:2017
+msgid "Unknown operation."
+msgstr ""
+
+#. translators: %d is the maximum number of brackets.
+#: includes/settings.php:455
+msgid "Up to %d, smallest first. Anything that is not a positive number is dropped. Shoppers can also type an amount of their own."
+msgstr ""
+
+#: includes/wizard.php:461
+msgid "Use what was found"
+msgstr ""
+
+#. translators: %s is a number field.
+#: includes/settings.php:489
+msgid "Used only when the group-size question is switched on above. Quantities are worked out for this many people — a group of twenty is not well served by a list for eight."
+msgstr ""
+
+#: includes/dashboard.php:203
+msgid "Usually takes"
+msgstr ""
+
+#: includes/wizard.php:575
+msgid "Vocabulary packs"
+msgstr ""
+
+#: includes/wizard.php:115
+msgid "Vocabulary packs saved."
+msgstr ""
+
+#: includes/privacy.php:69 includes/privacy.php:87
+msgid "Webtech Solutions Guided Shopping Assistant"
+msgstr ""
+
+#: includes/gating.php:400
+msgid "What Pro adds"
+msgstr ""
+
+#: assets/block-editor.js:99 includes/block.php:157 includes/conversation.php:661 includes/conversation.php:686 includes/conversation.php:747 includes/conversation.php:901 includes/conversation.php:975 includes/settings.php:677
+msgid "What are you looking for?"
+msgstr ""
+
+#: includes/dashboard.php:308
+msgid "What customers asked for"
+msgstr ""
+
+#: includes/conversation.php:471
+msgid "What do you need, and how many?"
+msgstr ""
+
+#: includes/conversation.php:637
+msgid "What else are you looking for?"
+msgstr ""
+
+#: includes/conversation.php:641
+msgid "What else do you need?"
+msgstr ""
+
+#: includes/conversation.php:1208 includes/conversation.php:1213
+msgid "What kind of drinks?"
+msgstr ""
+
+#: includes/settings.php:268
+msgid "What shoppers see"
+msgstr ""
+
+#: includes/gating.php:218
+msgid "What the assistant actually sold, its conversion rate, and the paths customers take through it."
+msgstr ""
+
+#: includes/wizard.php:295
+msgid "What the assistant offers"
+msgstr ""
+
+#: includes/dashboard.php:58
+msgid "What the assistant sold"
+msgstr ""
+
+#: includes/wizard.php:382
+msgid "What the customer sees"
+msgstr ""
+
+#. translators: %s is a category slug.
+#: includes/wizard.php:418
+msgid "What the customer sees for %s"
+msgstr ""
+
+#: includes/admin.php:769
+msgid "What the customer types. Matched anywhere in their message, whatever the capitals."
+msgstr ""
+
+#. translators: %s is the budget the customer stated, if any.
+#: includes/admin.php:196 includes/bootstrap.php:1535 includes/privacy.php:305
+msgid "What they asked for"
+msgstr ""
+
+#: includes/settings.php:613
+msgid "What this plugin is called in the admin menu. For a store you built for a client. Leave it empty for Shopping Assistant."
+msgstr ""
+
+#: includes/conversation.php:622 includes/sequence.php:56
+msgid "What would you like to spend?"
+msgstr ""
+
+#: includes/wizard.php:519
+msgid "What your catalogue taught the assistant"
+msgstr ""
+
+#: includes/wizard.php:479
+msgid "When a customer asks for something you do not stock, the assistant can take the request and email it to you instead of saying no. Turn it off if nobody is watching that inbox."
+msgstr ""
+
+#: includes/settings.php:545
+msgid "Where it appears"
+msgstr ""
+
+#: includes/conversation.php:1186
+msgid "Which kind of alcohol do you mean?"
+msgstr ""
+
+#: includes/settings.php:600
+msgid "White label"
+msgstr ""
+
+#: includes/gating.php:229
+msgid "White labelling"
+msgstr ""
+
+#: includes/sequence.php:48
+msgid "Who is it for?"
+msgstr ""
+
+#: includes/admin.php:509
+msgid "Words searched:"
+msgstr ""
+
+#: includes/privacy.php:249
+msgid "You"
+msgstr ""
+
+#: includes/wizard.php:467
+msgid "You have edited this list. The assistant keeps your version, even as your catalogue changes."
+msgstr ""
+
+#: includes/conversation.php:2778
+msgid "You have room left if you want to add one more thing."
+msgstr ""
+
+#: includes/admin.php:809
+msgid "Your additions"
+msgstr ""
+
+#: includes/settings.php:581
+msgid "Your data"
+msgstr ""
+
+#: includes/frontend.php:237
+msgid "Your list"
+msgstr ""
+
+#. translators: 1: what the list costs, 2: the customer's budget. Both are formatted money amounts.
+#: includes/conversation.php:2469
+msgid "Your list comes to %1$s of your %2$s budget. That is everything that fits from what you chose — choose \"Add something else\" to use more of it."
+msgstr ""
+
+#: includes/frontend.php:275
+msgid "Your list did not change. Try again."
+msgstr ""
+
+#. translators: %s is a formatted money amount, e.g. $42.00
+#: includes/conversation.php:1965
+msgid "Your list is already at %s, which uses the whole budget.\\n\\nRaise it, or remove something first."
+msgstr ""
+
+#: includes/admin.php:801
+msgid "Your shop has no product categories yet."
+msgstr ""
+
+#: includes/products.php:136
+msgid "a product type the assistant does not add to a cart"
+msgstr ""
+
+#. translators: %s is a number of orders.
+#: includes/dashboard.php:214
+msgid "across %s assisted order"
+msgid_plural "across %s assisted orders"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s is a number of orders.
+#: includes/dashboard.php:245 includes/dashboard.php:258
+msgid "across %s order"
+msgid_plural "across %s orders"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/dashboard.php:205
+msgid "from opening the assistant to paying"
+msgstr ""
+
+#: includes/products.php:141
+msgid "hidden from your catalogue"
+msgstr ""
+
+#: includes/admin.php:713
+msgid "in"
+msgstr ""
+
+#: includes/admin.php:772
+msgid "insect repellent, bite cream"
+msgstr ""
+
+#. translators: %s is a date and time.
+#: includes/wizard.php:552
+msgid "last read %s"
+msgstr ""
+
+#: includes/admin.php:768
+msgid "mosquito bites"
+msgstr ""
+
+#. translators: 1: a number of products, 2: a date and time, or "never".
+#: includes/admin.php:460 includes/wizard.php:213
+msgid "never"
+msgstr ""
+
+#: includes/products.php:140
+msgid "no price, or nothing concrete to add to a cart"
+msgstr ""
+
+#: includes/products.php:142
+msgid "no words to search on"
+msgstr ""
+
+#. translators: %s is the contact detail the customer typed into the chat.
+#: includes/admin.php:508 includes/bootstrap.php:1531
+msgid "none"
+msgstr ""
+
+#. translators: %s is the customer's registered account email, or a note that they were not signed in.
+#: includes/bootstrap.php:1529
+msgid "not signed in"
+msgstr ""
+
+#. translators: %s is the budget the customer stated, if any.
+#: includes/bootstrap.php:1533 includes/conversation.php:2857
+msgid "not stated"
+msgstr ""
+
+#: includes/admin.php:469
+msgid "something for sunburn and a razor"
+msgstr ""
+
+#: includes/wizard.php:424
+msgid "suggested"
+msgstr ""
+
+#: includes/conversation.php:2858
+msgid "your account email"
+msgstr ""
+
